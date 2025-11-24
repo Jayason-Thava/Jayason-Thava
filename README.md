@@ -13,7 +13,6 @@ I am passionate about transforming data into meaningful insights using modern an
 - Advanced formulas, Pivot Tables, VLOOKUP, IF, INDEX-MATCH  
 - Data cleaning using Power Query  
 - Creating interactive dashboards and reports  
-- Basic automation with Macros & VBA  
 
 <br>
 
